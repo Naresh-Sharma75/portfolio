@@ -1,0 +1,39 @@
+.footer {
+  background-color: #4B245A;
+  color: #ccc;
+  padding: 25px 10%;
+  text-align: center;
+  border-top: 1px solid #222;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.footer p {
+  font-size: 16px;
+}
+
+.social-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.social-links a:hover {
+  color: #4c4cff;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
